@@ -1,6 +1,6 @@
 services:
   app:
-    image: YOUR_DH_USER/node-mongo-app:v1
+    image: shambhavi4/node-mongo-app:v1
     container_name: node-app
     ports:
       - "3000:3000"

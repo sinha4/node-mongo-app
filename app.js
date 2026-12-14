@@ -24,3 +24,5 @@ async function connect() {
 connect();
 
 app.listen(3000, () => console.log('Server running on port 3000'));
+
+app.get('/about', (req, res) => res.send('About page: DevOps lab app v1'));
